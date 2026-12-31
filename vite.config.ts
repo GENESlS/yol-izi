@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project sites are served below /<repository>/.
+    // Relative URLs keep the build portable for both local previews and Pages.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
