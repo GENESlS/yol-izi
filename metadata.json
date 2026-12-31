@@ -1,0 +1,6 @@
+{
+  "name": "Roadmark",
+  "description": "A simple route showcase powered by Google Maps routing with live thumbnail points of interest along the road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
